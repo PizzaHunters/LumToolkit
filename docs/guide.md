@@ -1,6 +1,6 @@
 # Lum Toolkit 使用指南
 
-[返回首页](../README.md) · [下载 Win64 插件](https://github.com/PizzaHunters/LumToolkit-Showcase/releases/download/v1.2.0/LumToolkit-1.2.0-Win64.zip)
+[返回首页](../README.md) · [下载 Win64 插件](https://github.com/PizzaHunters/LumToolkit/releases/download/v1.2.0/LumToolkit-1.2.0-Win64.zip)
 
 ## 安装和升级
 

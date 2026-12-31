@@ -2,7 +2,7 @@
 
 **Technical art tools for Unreal Engine 5.8**  ·  Win64  ·  v1.2.0
 
-[Download LumToolkit-1.2.0-Win64.zip](https://github.com/PizzaHunters/LumToolkit-Showcase/releases/download/v1.2.0/LumToolkit-1.2.0-Win64.zip)  ·  [中文使用指南](docs/guide.md)  ·  [Release notes](https://github.com/PizzaHunters/LumToolkit-Showcase/releases/tag/v1.2.0)
+[Download LumToolkit-1.2.0-Win64.zip](https://github.com/PizzaHunters/LumToolkit/releases/download/v1.2.0/LumToolkit-1.2.0-Win64.zip)  ·  [中文使用指南](docs/guide.md)  ·  [Release notes](https://github.com/PizzaHunters/LumToolkit/releases/tag/v1.2.0)
 
 Lum Toolkit puts asset comparison, mesh editing, texture limits and viewport controls in a dockable Unreal Editor panel. The interface is in Simplified Chinese. This repository hosts documentation and compiled builds. The implementation is maintained privately.
 
@@ -33,4 +33,4 @@ The build targets **Windows x64, UE 5.8 and the bundled CPython 3.11**. It uses 
 
 The release archive passed 64 offline tests and a simulated editor startup. In-editor interaction has not yet been verified. Test on a copy of representative assets before batch edits.
 
-[Report an issue](https://github.com/PizzaHunters/LumToolkit-Showcase/issues) with your UE version, steps and relevant log messages. Remove private paths, URLs and project data before posting.
+[Report an issue](https://github.com/PizzaHunters/LumToolkit/issues) with your UE version, steps and relevant log messages. Remove private paths, URLs and project data before posting.
