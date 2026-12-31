@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1056" height="1020" viewBox="0 0 1056 1020" role="img" aria-labelledby="t d">
+<title id="t">Lum Toolkit · 两种面板外观</title>
+<desc id="d">面板示意。浅色显示资产管理与视口控件，深色显示资产编辑。</desc>
+<rect width="1056" height="1020" fill="#EDEDED" rx="28"/>
+<g font-family="'Inter','Helvetica Neue','Segoe UI',Arial,'Noto Sans SC','PingFang SC','Microsoft YaHei UI',sans-serif"><g transform="translate(40 40)">
+<rect x="0" y="0" width="472" height="940" rx="20" fill="#FFFFFF" stroke="#DEDEDE"/>
+<g transform="translate(24 28) scale(.3125)" fill="#111111"><path d="M12 31L36 17V68L65 85L93 69V45L116 31V80L65 111L12 80Z M41 41L65 27L89 41L65 54Z"/></g>
+<text x="76" y="48" fill="#111111" font-size="25" font-weight="650" text-anchor="start">Lum Toolkit</text>
+<text x="76" y="69" fill="#616161" font-size="14" font-weight="400" text-anchor="start">StudioDemo</text>
+<rect x="20" y="92" width="138.66666666666666" height="32" rx="16" fill="#EDEDED" stroke="#111111"/>
+<g transform="translate(62.33333333333333 100) scale(0.6666666666666666)" stroke="#252525" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M16.5 12a4.5 4.5 0 1 1-9 0 4.5 4.5 0 1 1 9 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></g>
+<text x="101.33333333333333" y="113.5" fill="#252525" font-size="14" font-weight="600" text-anchor="middle">浅色</text>
+<rect x="166.66666666666666" y="92" width="138.66666666666666" height="32" rx="16" fill="#FFFFFF" stroke="#DEDEDE"/>
+<g transform="translate(209 100) scale(0.6666666666666666)" stroke="#252525" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 14.2A9 9 0 1 1 9.8 3.2a8 8 0 0 0 11 11Z"/></g>
+<text x="248" y="113.5" fill="#252525" font-size="14" font-weight="400" text-anchor="middle">深色</text>
+<rect x="313.3333333333333" y="92" width="138.66666666666666" height="32" rx="16" fill="#FFFFFF" stroke="#DEDEDE"/>
+<g transform="translate(355.66666666666663 100) scale(0.6666666666666666)" stroke="#252525" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14q2 0 2 2v9q0 2-2 2H5q-2 0-2-2V6q0-2 2-2ZM12 17v3M8 20h8"/></g>
+<text x="394.66666666666663" y="113.5" fill="#252525" font-size="14" font-weight="400" text-anchor="middle">自动</text>
+<rect x="20" y="132" width="212" height="40" rx="20" fill="#FFFFFF" stroke="#DEDEDE"/>
+<g transform="translate(81 144) scale(0.6666666666666666)" stroke="#252525" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h3m6 0h7M4 17h7m6 0h3M13 7a3 3 0 1 1-6 0 3 3 0 1 1 6 0M17 17a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></g>
+<text x="138" y="157.5" fill="#252525" font-size="16" font-weight="400" text-anchor="middle">插件设置…</text>
+<rect x="240" y="132" width="212" height="40" rx="20" fill="#FFFFFF" stroke="#DEDEDE"/>
+<g transform="translate(301 144) scale(0.6666666666666666)" stroke="#252525" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v2q0 2 2 2h12q2 0 2-2v-2"/></g>
+<text x="358" y="157.5" fill="#252525" font-size="16" font-weight="400" text-anchor="middle">载入预设…</text>
+<rect x="16" y="192" width="440" height="320" rx="20" fill="#F6F6F6" stroke="none"/>
+<g transform="translate(32 214) scale(0.8333333333333334)" stroke="#111111" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5ZM2 12l10 5 10-5M2 17l10 5 10-5"/></g>
+<text x="60" y="230" fill="#111111" font-size="19" font-weight="600" text-anchor="start">资产管理</text>
+<g transform="translate(420 216) scale(0.6666666666666666)" stroke="#616161" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="m5 11 7-7 7 7M12 4v16"/></g>
+<text x="36" y="266" fill="#616161" font-size="15" font-weight="400" text-anchor="start" font-family="Cascadia Mono, Consolas, monospace">/Game/Props  ·  /Game/Materials</text>
+<text x="36" y="289" fill="#616161" font-size="14" font-weight="400" text-anchor="start">本地基准 Catalog.json   →   Updates</text>
+<rect x="32" y="312" width="200" height="40" rx="20" fill="#FFFFFF" stroke="#DEDEDE"/>
+<text x="132" y="337.5" fill="#252525" font-size="16" font-weight="400" text-anchor="middle">使用选中目录</text>
+<rect x="240" y="312" width="200" height="40" rx="20" fill="#FFFFFF" stroke="#DEDEDE"/>
+<g transform="translate(279 324) scale(0.6666666666666666)" stroke="#252525" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6a2 2 0 0 1 2-2h4l3 3h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2ZM3 10h18"/></g>
+<text x="352" y="337.5" fill="#252525" font-size="16" font-weight="400" text-anchor="middle">打开输出目录</text>
+<rect x="32" y="360" width="200" height="40" rx="20" fill="#111111" stroke="#111111"/>
+<g transform="translate(87 372) scale(0.6666666666666666)" stroke="#FFFFFF" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 10a8.6 8.6 0 0 0-14-4.6L3.5 8M3.5 3v5h5m-5 6a8.6 8.6 0 0 0 14 4.6l3-2.6m0 5v-5h-5"/></g>
+<text x="144" y="385.5" fill="#FFFFFF" font-size="16" font-weight="600" text-anchor="middle">快速对比</text>
+<rect x="240" y="360" width="200" height="40" rx="20" fill="#FFFFFF" stroke="#DEDEDE"/>
+<text x="340" y="385.5" fill="#252525" font-size="16" font-weight="400" text-anchor="middle">联网对比</text>
+<rect x="32" y="408" width="200" height="40" rx="20" fill="#FFFFFF" stroke="#DEDEDE"/>
+<text x="132" y="433.5" fill="#252525" font-size="16" font-weight="400" text-anchor="middle">保存基准</text>
+<rect x="240" y="408" width="200" height="40" rx="20" fill="#FFFFFF" stroke="#DEDEDE"/>
+<text x="340" y="433.5" fill="#252525" font-size="16" font-weight="400" text-anchor="middle">审核缺失</text>
+<rect x="32" y="456" width="200" height="40" rx="20" fill="#FFFFFF" stroke="#DEDEDE"/>
+<text x="132" y="481.5" fill="#252525" font-size="16" font-weight="400" text-anchor="middle">资产统计</text>
+<rect x="240" y="456" width="200" height="40" rx="20" fill="#FFFFFF" stroke="#DEDEDE"/>
+<text x="340" y="481.5" fill="#252525" font-size="16" font-weight="400" text-anchor="middle">导出 OWL</text>
+<rect x="16" y="544" width="440" height="64" rx="20" fill="#F6F6F6" stroke="none"/>
+<g transform="translate(32 566) scale(0.8333333333333334)" stroke="#111111" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 9 5v10l-9 5-9-5V7ZM3 7l9 5 9-5m-9 5v10"/></g>
+<text x="60" y="582" fill="#111111" font-size="19" font-weight="600" text-anchor="start">资产编辑</text>
+<g transform="translate(420 568) scale(0.6666666666666666)" stroke="#616161" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></g>
+<rect x="16" y="640" width="440" height="208" rx="20" fill="#F6F6F6" stroke="none"/>
+<g transform="translate(32 662) scale(0.8333333333333334)" stroke="#111111" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14q2 0 2 2v9q0 2-2 2H5q-2 0-2-2V6q0-2 2-2ZM12 17v3M8 20h8"/></g>
+<text x="60" y="678" fill="#111111" font-size="19" font-weight="600" text-anchor="start">视口  ·  FPS</text>
+<g transform="translate(420 664) scale(0.6666666666666666)" stroke="#616161" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="m5 11 7-7 7 7M12 4v16"/></g>
+<rect x="32" y="696" width="130.66666666666666" height="40" rx="20" fill="#FFFFFF" stroke="#DEDEDE"/>
+<text x="97.33333333333333" y="721.5" fill="#252525" font-size="16" font-weight="400" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace">30</text>
+<rect x="170.66666666666666" y="696" width="130.66666666666666" height="40" rx="20" fill="#FFFFFF" stroke="#DEDEDE"/>
+<text x="236" y="721.5" fill="#252525" font-size="16" font-weight="400" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace">60</text>
+<rect x="309.3333333333333" y="696" width="130.66666666666666" height="40" rx="20" fill="#FFFFFF" stroke="#DEDEDE"/>
+<text x="374.66666666666663" y="721.5" fill="#252525" font-size="16" font-weight="400" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace">90</text>
+<rect x="32" y="744" width="130.66666666666666" height="40" rx="20" fill="#FFFFFF" stroke="#DEDEDE"/>
+<text x="97.33333333333333" y="769.5" fill="#252525" font-size="16" font-weight="400" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace">120</text>
+<rect x="170.66666666666666" y="744" width="130.66666666666666" height="40" rx="20" fill="#FFFFFF" stroke="#DEDEDE"/>
+<text x="236" y="769.5" fill="#252525" font-size="16" font-weight="400" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace">144</text>
+<rect x="309.3333333333333" y="744" width="130.66666666666666" height="40" rx="20" fill="#FFFFFF" stroke="#DEDEDE"/>
+<text x="374.66666666666663" y="769.5" fill="#252525" font-size="16" font-weight="400" text-anchor="middle">不限</text>
+<rect x="32" y="792" width="408" height="40" rx="20" fill="#FFFFFF" stroke="#DEDEDE"/>
+<text x="236" y="817.5" fill="#252525" font-size="16" font-weight="400" text-anchor="middle">显示 / 隐藏 FPS</text>
+<path d="M1 884H471V920Q471 939 452 939H20Q1 939 1 920Z" fill="#F6F6F6"/>
+<g transform="translate(20 903) scale(0.75)" stroke="#177446" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M8 12l3 3 5-6"/></g>
+<text x="46" y="918" fill="#177446" font-size="15" font-weight="400" text-anchor="start">已选择 2 个扫描目录，将递归检索。</text>
+</g><g transform="translate(544 40)">
+<rect x="0" y="0" width="472" height="940" rx="20" fill="#151515" stroke="#393939"/>
+<g transform="translate(24 28) scale(.3125)" fill="#FAFAFA"><path d="M12 31L36 17V68L65 85L93 69V45L116 31V80L65 111L12 80Z M41 41L65 27L89 41L65 54Z"/></g>
+<text x="76" y="48" fill="#FAFAFA" font-size="25" font-weight="650" text-anchor="start">Lum Toolkit</text>
+<text x="76" y="69" fill="#B0B0B0" font-size="14" font-weight="400" text-anchor="start">StudioDemo</text>
+<rect x="20" y="92" width="138.66666666666666" height="32" rx="16" fill="#151515" stroke="#393939"/>
+<g transform="translate(62.33333333333333 100) scale(0.6666666666666666)" stroke="#E8E8E8" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M16.5 12a4.5 4.5 0 1 1-9 0 4.5 4.5 0 1 1 9 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></g>
+<text x="101.33333333333333" y="113.5" fill="#E8E8E8" font-size="14" font-weight="400" text-anchor="middle">浅色</text>
+<rect x="166.66666666666666" y="92" width="138.66666666666666" height="32" rx="16" fill="#2B2B2B" stroke="#FAFAFA"/>
+<g transform="translate(209 100) scale(0.6666666666666666)" stroke="#E8E8E8" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 14.2A9 9 0 1 1 9.8 3.2a8 8 0 0 0 11 11Z"/></g>
+<text x="248" y="113.5" fill="#E8E8E8" font-size="14" font-weight="600" text-anchor="middle">深色</text>
+<rect x="313.3333333333333" y="92" width="138.66666666666666" height="32" rx="16" fill="#151515" stroke="#393939"/>
+<g transform="translate(355.66666666666663 100) scale(0.6666666666666666)" stroke="#E8E8E8" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14q2 0 2 2v9q0 2-2 2H5q-2 0-2-2V6q0-2 2-2ZM12 17v3M8 20h8"/></g>
+<text x="394.66666666666663" y="113.5" fill="#E8E8E8" font-size="14" font-weight="400" text-anchor="middle">自动</text>
+<rect x="20" y="132" width="212" height="40" rx="20" fill="#151515" stroke="#393939"/>
+<g transform="translate(81 144) scale(0.6666666666666666)" stroke="#E8E8E8" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h3m6 0h7M4 17h7m6 0h3M13 7a3 3 0 1 1-6 0 3 3 0 1 1 6 0M17 17a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></g>
+<text x="138" y="157.5" fill="#E8E8E8" font-size="16" font-weight="400" text-anchor="middle">插件设置…</text>
+<rect x="240" y="132" width="212" height="40" rx="20" fill="#151515" stroke="#393939"/>
+<g transform="translate(301 144) scale(0.6666666666666666)" stroke="#E8E8E8" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v2q0 2 2 2h12q2 0 2-2v-2"/></g>
+<text x="358" y="157.5" fill="#E8E8E8" font-size="16" font-weight="400" text-anchor="middle">载入预设…</text>
+<rect x="16" y="192" width="440" height="64" rx="20" fill="#1E1E1E" stroke="none"/>
+<g transform="translate(32 214) scale(0.8333333333333334)" stroke="#FAFAFA" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5ZM2 12l10 5 10-5M2 17l10 5 10-5"/></g>
+<text x="60" y="230" fill="#FAFAFA" font-size="19" font-weight="600" text-anchor="start">资产管理</text>
+<g transform="translate(420 216) scale(0.6666666666666666)" stroke="#B0B0B0" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></g>
+<rect x="16" y="288" width="440" height="376" rx="20" fill="#1E1E1E" stroke="none"/>
+<g transform="translate(32 310) scale(0.8333333333333334)" stroke="#FAFAFA" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 9 5v10l-9 5-9-5V7ZM3 7l9 5 9-5m-9 5v10"/></g>
+<text x="60" y="326" fill="#FAFAFA" font-size="19" font-weight="600" text-anchor="start">资产编辑</text>
+<g transform="translate(420 312) scale(0.6666666666666666)" stroke="#B0B0B0" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="m5 11 7-7 7 7M12 4v16"/></g>
+<rect x="32" y="344" width="408" height="40" rx="20" fill="#151515" stroke="#393939"/>
+<text x="236" y="369.5" fill="#E8E8E8" font-size="16" font-weight="400" text-anchor="middle">应用旋转与缩放</text>
+<text x="36" y="413" fill="#B0B0B0" font-size="14" font-weight="400" text-anchor="start">修改轴心</text>
+<rect x="32" y="428" width="200" height="40" rx="20" fill="#151515" stroke="#393939"/>
+<text x="132" y="453.5" fill="#E8E8E8" font-size="16" font-weight="400" text-anchor="middle">底部中心</text>
+<rect x="240" y="428" width="200" height="40" rx="20" fill="#151515" stroke="#393939"/>
+<text x="340" y="453.5" fill="#E8E8E8" font-size="16" font-weight="400" text-anchor="middle">包围盒中心</text>
+<rect x="32" y="476" width="200" height="40" rx="20" fill="#151515" stroke="#393939"/>
+<text x="132" y="501.5" fill="#E8E8E8" font-size="16" font-weight="400" text-anchor="middle">顶部中心</text>
+<rect x="240" y="476" width="200" height="40" rx="20" fill="#151515" stroke="#393939"/>
+<text x="340" y="501.5" fill="#E8E8E8" font-size="16" font-weight="400" text-anchor="middle">世界原点</text>
+<text x="36" y="545" fill="#B0B0B0" font-size="14" font-weight="400" text-anchor="start">贴图最大尺寸  ·  px</text>
+<rect x="32" y="560" width="130.66666666666666" height="40" rx="20" fill="#151515" stroke="#393939"/>
+<text x="97.33333333333333" y="585.5" fill="#E8E8E8" font-size="16" font-weight="400" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace">256</text>
+<rect x="170.66666666666666" y="560" width="130.66666666666666" height="40" rx="20" fill="#151515" stroke="#393939"/>
+<text x="236" y="585.5" fill="#E8E8E8" font-size="16" font-weight="400" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace">512</text>
+<rect x="309.3333333333333" y="560" width="130.66666666666666" height="40" rx="20" fill="#151515" stroke="#393939"/>
+<text x="374.66666666666663" y="585.5" fill="#E8E8E8" font-size="16" font-weight="400" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace">1024</text>
+<rect x="32" y="608" width="130.66666666666666" height="40" rx="20" fill="#151515" stroke="#393939"/>
+<text x="97.33333333333333" y="633.5" fill="#E8E8E8" font-size="16" font-weight="400" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace">2048</text>
+<rect x="170.66666666666666" y="608" width="130.66666666666666" height="40" rx="20" fill="#151515" stroke="#393939"/>
+<text x="236" y="633.5" fill="#E8E8E8" font-size="16" font-weight="400" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace">4096</text>
+<rect x="309.3333333333333" y="608" width="130.66666666666666" height="40" rx="20" fill="#151515" stroke="#393939"/>
+<text x="374.66666666666663" y="633.5" fill="#E8E8E8" font-size="16" font-weight="400" text-anchor="middle">恢复默认</text>
+<rect x="16" y="696" width="440" height="64" rx="20" fill="#1E1E1E" stroke="none"/>
+<g transform="translate(32 718) scale(0.8333333333333334)" stroke="#FAFAFA" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14q2 0 2 2v9q0 2-2 2H5q-2 0-2-2V6q0-2 2-2ZM12 17v3M8 20h8"/></g>
+<text x="60" y="734" fill="#FAFAFA" font-size="19" font-weight="600" text-anchor="start">视口  ·  FPS</text>
+<g transform="translate(420 720) scale(0.6666666666666666)" stroke="#B0B0B0" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></g>
+<path d="M1 884H471V920Q471 939 452 939H20Q1 939 1 920Z" fill="#1E1E1E"/>
+<g transform="translate(20 903) scale(0.75)" stroke="#B0B0B0" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M12 11v5m0-9v.3"/></g>
+<text x="46" y="918" fill="#B0B0B0" font-size="15" font-weight="400" text-anchor="start">就绪。</text>
+</g></g></svg>

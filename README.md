@@ -1,36 +1,45 @@
-# Lum Toolkit
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="media/cover-dark.svg">
+  <img src="media/cover.svg" width="100%" alt="Lum Toolkit 1.3.0 · Unreal Engine 5.8 技术美术工具">
+</picture>
 
-**Technical art tools for Unreal Engine 5.8**  ·  Win64  ·  v1.2.0
+<p align="center">简体中文　/　<a href="README.en.md">English</a>　　 <a href="docs/guide.md">使用指南</a>　·　<a href="docs/guide.md#upgrade">从旧版升级</a>　·　<a href="https://github.com/PizzaHunters/LumToolkit/issues">反馈问题</a></p>
 
-[Download LumToolkit-1.2.0-Win64.zip](https://github.com/PizzaHunters/LumToolkit/releases/download/v1.2.0/LumToolkit-1.2.0-Win64.zip)  ·  [中文使用指南](docs/guide.md)  ·  [Release notes](https://github.com/PizzaHunters/LumToolkit/releases/tag/v1.2.0)
+# Lum Toolkit · 虚幻引擎技术美术工具
 
-Lum Toolkit puts asset comparison, mesh editing, texture limits and viewport controls in a dockable Unreal Editor panel. The interface is in Simplified Chinese. This repository hosts documentation and compiled builds. The implementation is maintained privately.
+在一个可停靠的面板里对比蓝图清单、调整网格轴心、批量限制贴图尺寸，也可以随时切换视口帧率。
 
-## Install
+[下载 Lum Toolkit 1.3.0 · Windows 64 位](https://raw.githubusercontent.com/PizzaHunters/LumToolkit/main/Releases/LumToolkit-1.3.0-Win64.zip)　·　[SHA-256](Releases/LumToolkit-1.3.0-Win64.zip.sha256)　·　[历史版本](https://github.com/PizzaHunters/LumToolkit/releases/tag/v1.2.0)
 
-1. Download the **Win64 ZIP** listed above. GitHub’s automatic source archives contain the documentation only.
-2. Close the editor. Extract the `LumToolkit` folder into an existing project's `Plugins` directory. Check that the descriptor is at `Plugins/LumToolkit/LumToolkit.uplugin`.
-3. Enable **Lum Toolkit** in **Edit → Plugins**, restart the editor and open **Window → Lum Toolkit**.
+适用环境为 Unreal Editor 5.8、Windows x64 和引擎自带的 CPython 3.11。插件界面使用简体中文。请下载上方安装包，GitHub 的源码归档用于查看本仓库的文档和发布文件。
 
-The build targets **Windows x64, UE 5.8 and the bundled CPython 3.11**. It uses Python Editor Script Plugin, Editor Scripting Utilities and Geometry Script. The plugin needs a writable directory for local settings, generated widgets and exports.
+## 1.3.0 的面板外观
 
-## 快速上手
+面板默认跟随 Windows 应用外观，也可以直接选择「浅色」或「深色」。切换时会保留展开的分组和扫描范围。「快速对比」用高对比度按钮标出，状态栏通过图标、文字和颜色提示操作结果。
 
-在内容浏览器中选中一个或多个文件夹，打开 **窗口 → Lum Toolkit**。点击 **使用选中目录**，确认扫描范围，首次点击 **保存基准**。添加蓝图后，使用 **快速对比** 导出新增清单。这个流程可完全离线使用。
+![面板示意图。左侧为浅色的资产管理和视口，右侧为深色的资产编辑。](media/panels.svg)
 
-| 面板 | 操作 |
-| --- | --- |
-| Asset Manager | 多目录蓝图检索、排除规则、JSON 对比、缺失审核、统计和 OWL 导出 |
-| 资产编辑 | 应用旋转与缩放、调整静态网格体轴心、批量设置贴图尺寸上限 |
-| 视口 | 设置帧率上限、切换 FPS 显示 |
+*面板布局示意。项目名与目录为示例，字体和控件尺寸随编辑器缩放而变化。*
 
-**默认导出位置**为 `LumToolkit/Saved/<工程名>/Updates/`。首次打开面板时，UE 会在插件内创建一个编辑器控件蓝图。
+## 第一次对比资产
+
+1. 关闭编辑器，将安装包内的 `LumToolkit` 文件夹解压到项目的 `Plugins` 下。确认存在 `Plugins/LumToolkit/LumToolkit.uplugin`。
+2. 在「编辑 → 插件」启用 Lum Toolkit，重启后打开「窗口 → Lum Toolkit」。
+3. 在内容浏览器选中要跟踪的文件夹，例如 `/Game/Props`，点击「使用选中目录」。未设置 JSON 文件和 API 时，点击「保存基准」。
+4. 新增一个蓝图，再点击「快速对比」。通过「打开输出目录」查看 `Updates` 下的新增清单。没有新增时不会生成空文件。
+
+整个流程可以离线完成。已有 JSON 清单或网站接口时，参阅[数据源设置](docs/guide.md#catalog)。
+
+## 常用操作
+
+| 要做的事 | 从面板进入 | 结果 |
+| --- | --- | --- |
+| 查找缺失或重名的蓝图 | 资产管理 → 审核缺失 | 按扫描范围生成审核报告 |
+| 调整多个模型的轴心 | 资产编辑 → 修改轴心 | 创建网格副本并更新关卡引用 |
+| 限制贴图尺寸 | 资产编辑 → 贴图最大尺寸 | 修改选中 Texture2D 的最大尺寸，保留导入源文件 |
+| 对比视口帧率 | 视口 → 显示 / 隐藏 FPS | 设定本次编辑会话的帧率上限，或选择不限 |
 
 > [!IMPORTANT]
-> 网格工具会创建副本并更新关卡引用。移除插件、提交项目或打包前，请先将仍在使用的副本通过内容浏览器移入工程，修复引用并保存。
+> 项目提交、打包或移除插件前，请在内容浏览器中把关卡仍引用的网格副本从 `/LumToolkit/Saved/Meshes` 移入工程内容目录，修复引用并保存。
 
-## Build checks
-
-The release archive passed 64 offline tests and a simulated editor startup. In-editor interaction has not yet been verified. Test on a copy of representative assets before batch edits.
-
-[Report an issue](https://github.com/PizzaHunters/LumToolkit/issues) with your UE version, steps and relevant log messages. Remove private paths, URLs and project data before posting.
+安装包包含编译后的核心与面板模块。仓库提供文档、视觉素材、安装包与校验文件。[查看兼容性和测试范围](docs/guide.md#checks)

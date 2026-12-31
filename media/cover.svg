@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-labelledby="title desc">
+<title id="title">Lum Toolkit 1.3.0</title>
+<desc id="desc">Technical art tools for Unreal Engine 5.8, Windows x64</desc>
+<rect width="1600" height="420" rx="28" fill="#F6F6F6"/>
+<g font-family="Inter, Helvetica Neue, Segoe UI, Arial, sans-serif">
+  <text x="98" y="194" fill="#111111" font-size="122" font-weight="650" letter-spacing="-5">Lum Toolkit</text>
+  <text x="104" y="264" fill="#252525" font-size="42" letter-spacing="-1">Technical art tools for Unreal Engine</text>
+  <text x="105" y="329" fill="#616161" font-size="28" font-weight="500">v1.3.0  ·  UE 5.8  ·  Windows x64</text>
+</g>
+<g transform="translate(986 1) scale(.90)" fill="none">
+<defs>
+  <path id="tile" d="M160 0 C227 0 252 0 279 15 C290 21 299 30 305 41 C320 68 320 93 320 160 C320 227 320 252 305 279 C299 290 290 299 279 305 C252 320 227 320 160 320 C93 320 68 320 41 305 C30 299 21 290 15 279 C0 252 0 227 0 160 C0 93 0 68 15 41 C21 30 30 21 41 15 C68 0 93 0 160 0Z"/>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2=".18">
+    <stop stop-color="#969694"/><stop offset=".052" stop-color="#dfdedd"/><stop offset=".13" stop-color="#bbbbba"/><stop offset=".32" stop-color="#aaa9a8"/><stop offset=".64" stop-color="#939394"/><stop offset=".85" stop-color="#7c7d80"/><stop offset=".95" stop-color="#c7c7c9"/><stop offset="1" stop-color="#7c7b79"/>
+  </linearGradient>
+  <linearGradient id="side" x1=".17" y1="0" x2=".9" y2="1">
+    <stop stop-color="#fff"/><stop offset=".48" stop-color="#f2f2f4"/><stop offset=".72" stop-color="#fefefe"/><stop offset="1" stop-color="#b9b9bc"/>
+  </linearGradient>
+  <linearGradient id="face" x1=".21" y1="0" x2=".86" y2=".94">
+    <stop stop-color="#fff"/><stop offset=".28" stop-color="#fbfbfc"/><stop offset=".63" stop-color="#f0f0f1"/><stop offset="1" stop-color="#dadbdd"/>
+  </linearGradient>
+  <linearGradient id="rim" x1=".1" y1="0" x2=".78" y2=".98">
+    <stop stop-color="#fafafa"/><stop offset=".26" stop-color="#fff"/><stop offset=".6" stop-color="#fff" stop-opacity=".25"/><stop offset=".86" stop-color="#fafafa"/><stop offset="1" stop-color="#fff" stop-opacity=".62"/>
+  </linearGradient>
+  <linearGradient id="metalA" x1="0" y1=".04" x2=".42" y2="1">
+    <stop stop-color="#555559"/><stop offset=".42" stop-color="#27272a"/><stop offset=".74" stop-color="#1a1a1c"/><stop offset="1" stop-color="#111113"/>
+  </linearGradient>
+  <linearGradient id="metalB" x1=".8" y1=".15" x2=".45" y2=".96">
+    <stop stop-color="#212123"/><stop offset=".66" stop-color="#0c0c0e"/><stop offset="1" stop-color="#040404"/>
+  </linearGradient>
+  <linearGradient id="shard" x1=".1" y1="0" x2="1" y2=".94">
+    <stop stop-color="#545458"/><stop offset=".42" stop-color="#303033"/><stop offset="1" stop-color="#151518"/>
+  </linearGradient>
+  <linearGradient id="inset" x1=".8" y1=".95" x2=".16" y2=".01">
+    <stop stop-color="#9a9a9d"/><stop offset=".26" stop-color="#f3f3f4"/><stop offset=".63" stop-color="#f6f6f8"/><stop offset=".84" stop-color="#96969a"/><stop offset="1" stop-color="#646468"/>
+  </linearGradient>
+  <filter id="blurA" x="-70%" y="-150%" width="240%" height="450%"><feGaussianBlur stdDeviation="23"/></filter>
+  <filter id="blurB" x="-80%" y="-90%" width="260%" height="310%"><feGaussianBlur stdDeviation="9"/></filter>
+  <linearGradient id="night" x1=".2" y1="0" x2=".8" y2="1">
+    <stop stop-color="#cecece"/><stop offset=".4" stop-color="#e9e9e9"/><stop offset=".74" stop-color="#f9f9f9"/><stop offset="1" stop-color="#ececec"/>
+  </linearGradient>
+  <linearGradient id="glint" x1="0" y1=".18" x2="1" y2=".9">
+    <stop stop-color="#a6a6a6"/><stop offset=".34" stop-color="#e9e9e9"/><stop offset=".58" stop-color="#fff"/><stop offset=".95" stop-color="#b9b9b9"/>
+  </linearGradient>
+  <g id="shape">
+    <path id="piece1" d="M12 32Q12 31 13 30.4L34.6 17.8Q36 17 36 18.6V67Q36 68 37 68.6L65 85V111L13 80.6Q12 80 12 79Z"/>
+    <path id="piece2" d="M64.25 85.3 92 69.57Q93 69 93 68V46Q93 45 94 44.4L114.6 31.86Q116 31 116 32.6V79Q116 80 115 80.6L64.25 110.7Z"/>
+    <path id="piece3" d="M42.5 41.8Q41 41 42.5 40.12L63.6 27.8Q65 27 66.4 27.8L87.5 40.12Q89 41 87.5 41.8L66.5 53.2Q65 54 63.5 53.2Z"/>
+  </g>
+</defs>
+<g class="ground">
+  <ellipse cx="293" cy="398" rx="130" ry="17" fill="#131317" opacity=".21" filter="url(#blurA)" transform="rotate(-5 293 398)"/>
+  <g transform="translate(140 115) rotate(-10 160 160) skewX(-1) scale(.98 .94)">
+    <use xlink:href="#tile" fill="#161616" fill-opacity=".16" filter="url(#blurA)"/>
+    <use xlink:href="#tile" y="-18" fill="#161617" fill-opacity=".09" filter="url(#blurB)"/>
+  </g>
+</g>
+<g transform="translate(129 74) rotate(-10 160 160) skewX(-1) scale(.98 .94)">
+  <g class="sculpture">
+    <use xlink:href="#tile" y="11" x="1" class="thick" fill="url(#edge)" stroke="#1a1a1a" stroke-opacity=".05"/>
+    <use xlink:href="#tile" y="8.5" class="thick" fill="url(#edge)"/>
+    <use xlink:href="#tile" y="5" class="border" fill="url(#side)" stroke="#fff" stroke-width=".7" stroke-opacity=".36"/>
+    <use xlink:href="#tile" y="2" fill="url(#side)"/>
+    <use xlink:href="#tile" class="face" fill="url(#face)" stroke="url(#rim)" stroke-width="2.4"/>
+    <use xlink:href="#tile" class="hair" transform="translate(2 2) scale(.9875)" stroke="url(#rim)" stroke-width="1.4"/>
+    <g transform="translate(34 34) scale(1.97)">
+       <use xlink:href="#shape" y="2.1" fill="#fff" stroke="#fff" stroke-width="1.0" stroke-linejoin="round"/>
+       <use xlink:href="#shape" fill="url(#inset)" stroke="url(#inset)" stroke-width="2.5" stroke-linejoin="round"/>
+       <use xlink:href="#piece1" fill="url(#metalA)"/><use xlink:href="#piece2" fill="url(#metalB)"/><use xlink:href="#piece3" fill="url(#shard)"/>
+    </g>
+  </g>
+</g>
+</g></svg>
